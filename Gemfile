@@ -16,7 +16,7 @@ gem "turbo-rails"
 gem "stimulus-rails"
 
 # Background jobs, HTTP and observability
-gem "sidekiq", "~> 8.0"
+gem "sidekiq", "~> 8.1"
 gem "redis", "~> 6.0"
 gem "faraday", "~> 2.12"
 gem "lograge"
