@@ -56,7 +56,7 @@ end
 
 group :test do
   gem "capybara"
-  gem "capybara-playwright-driver", "~> 0.5.14"
+  gem "capybara-playwright-driver", "~> 0.5.16"
   gem "webmock"
   gem "simplecov", require: false
   gem "shoulda-matchers"
