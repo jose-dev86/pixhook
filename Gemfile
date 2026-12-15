@@ -18,7 +18,7 @@ gem "stimulus-rails"
 # Background jobs, HTTP and observability
 gem "sidekiq", "~> 8.0"
 gem "redis", "~> 6.0"
-gem "faraday", "~> 2.12"
+gem "faraday", "~> 2.16"
 gem "lograge"
 gem "rails-i18n", "~> 8.0"
 gem "rqrcode", "~> 3.1"
